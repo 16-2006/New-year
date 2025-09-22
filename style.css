@@ -1,0 +1,73 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #9d5e8c;
+    overflow: hidden;
+}
+
+.year-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+}
+
+.year {
+    position: absolute;
+    font-size: 5rem;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+#year2024 {
+    color: #120227; /* Bright red */
+}
+
+#year2025 {
+    color: #e7eff1; /* Bright green */
+    opacity: 0;
+}
+
+.exit-left {
+    transform: translate(-150%, -50%);
+    opacity: 0;
+}
+
+.enter-right {
+    transform: translate(50%, -50%);
+    opacity: 1;
+}
+/*ligts*/
+.light {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background-color: rgb(255, 0, 76);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgb(157, 0, 255);
+    animation: blink 1s infinite alternate;
+}
+
+@keyframes blink {
+    from { opacity: 1; }
+    to { opacity: 0.5; }
+}
+
+/* Flowers */
+.flower {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(173, 13, 13);
+    border-radius: 50%;
+    transform: rotate(45deg);
+}
+
+
+
